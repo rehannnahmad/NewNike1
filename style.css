@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #890F0F;
+}
+
+.homepage {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: linear-gradient(rgb(0, 0, 0), rgb(153, 15, 15));
+    max-width: 90vw;
+    padding-top: 20px;
+    height: 95vh;
+}
+
+.container nav img {
+    width: 20px;
+    filter: invert(1);
+    opacity: 90%;
+}
+
+.container nav {
+    position: relative;
+    /* background-color: rgb(20, 64, 102); */
+    top: 20px;
+    width: 90vw;
+    height: 70px;
+    /* background-color: #df2424; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.container a {
+    text-decoration: none;
+    color: white;
+}
+
+.mainbox {
+    height: 80vh;
+    padding-top: 29px;
+    display: flex;
+    align-items: center;
+    padding: 0px 30px;
+    justify-content: space-between;
+}
+
+.maintext {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 40%;
+    color: white;
+}
+.container a{
+    transform: scale(1 ,1);
+    transition: transform 0.5s ease-in-out;
+}
+.container a:hover{
+    transform: scale(1.1, 1.1);
+}
+
+.gradienttext {
+    background: linear-gradient(to right, rgb(221, 151, 21), rgb(81, 38, 3));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.maintext div {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.maintext span:nth-child(2) {
+    font-size: 50px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 650;
+}
+
+.maintext span:nth-child(3) {
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+.cuttext span:nth-child(1) {
+    text-decoration: line-through;
+}
+
+.newprice {
+    font-weight: 100px;
+}
+
+.mainbox img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 650px;
+    transform: scale(1 ,1);
+    transition: transform 0.5s ease-in-out;
+}
+.mainbox img:hover{
+   transform: scale(1.1,1.1);
+}
+
+.mainbox button {
+    background-color: red;
+    color: white;
+    border: none;
+    width: 222px;
+    font-size: 18px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-weight: bolder;
+}
+
+@media screen and (max-width: 1100px) {
+    .mainbox img {
+        width: 60vw;
+        transition: all 1s ease-in;
+    }
+
+    .maintext span:nth-child(3) {
+        font-size: 10px;
+        text-overflow: ellipsis;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+    }
+
+    .maintext span:nth-child(2) {
+        font-size: 30px;
+        transition: all 1s ease-in-out;
+        font-family: "Poppins", sans-serif;
+        font-weight: 650;
+    }
+
+    nav svg {
+        width: 100px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .container nav {
+        border-bottom: 0px solid white;
+        padding-bottom: 10px;
+    }
+
+    .maintext {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 40%;
+        color: white;
+    }
+}
+
+@media screen and (max-width :500px) {
+    .maintext {
+        width: 50%;
+    }
+
+    .mainbox img {
+        width: 70vw;
+        transition: all 1s ease-in;
+    }
+
+    .container nav {
+        top: 0px;
+        transition: all 1s ease-in-out;
+    }
+
+    .maintext span:nth-child(3) {
+        font-size: 5px;
+        text-overflow: ellipsis;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+    }
+
+    .maintext span:nth-child(2) {
+        font-size: 20px;
+        transition: all 1s ease-in-out;
+        font-family: "Poppins", sans-serif;
+        font-weight: 650;
+    }
+
+    nav svg {
+        width: 50px;
+    }
+
+    .maintext div {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-size: 15px;
+    }
+
+    .mainbox button {
+        font-size: 10px;
+        width: auto;
+    }
+
+    .mainbox {
+        padding: 0px 10px;
+        transition: all 1s ease-in-out;
+    }
+}
